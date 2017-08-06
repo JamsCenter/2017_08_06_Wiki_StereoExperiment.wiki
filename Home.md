@@ -30,4 +30,5 @@ But if you start at 0.06 and increase the distance smoothly, the user will almos
 
 
 ## Nice Links
-- What is stereo depth: https://www.codeproject.com/Articles/257340/Creating-D-Image-from-DepthMap   
+- What is stereo depth: https://www.codeproject.com/Articles/257340/Creating-D-Image-from-DepthMap       
+![](https://www.codeproject.com/KB/graphics/3dgenerator/DoubleTes.jpg)
