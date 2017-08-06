@@ -5,3 +5,7 @@
 - https://i1.wp.com/urixblog.com/p/2012/2012.09.11-14v/picture-35.jpg
 - https://i2.wp.com/urixblog.com/p/2012/2012.09.rome-c.p3/picture-1.jpg
 - https://i0.wp.com/urixblog.com/p/2013/2013.11.18bt/picture-3.jpg
+
+- https://u.cubeupload.com/Ausm/HouseStereo.png
+- https://www.google.be/url?sa=i&rct=j&q=&esrc=s&source=imgres&cd=&ved=0ahUKEwjUwqGY4MPVAhUNK1AKHZQuDS0QjBwIBA&url=https%3A%2F%2Frandari.files.wordpress.com%2F2009%2F01%2Fapoldu_stereo-logo.jpg&psig=AFQjCNH4yTqitU-hoyrrZBU-TklHky9ZIw&ust=1502148183296879
+- 
