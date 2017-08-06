@@ -9,10 +9,21 @@
 
 # Draft Observation
 ## Depth experiment
+### My question
+ If I need to make a stereo app in Unity, what is the distance between the two cameras I have to set in aim to have a feeling of depth ? 
+### The observation n°1
  In Unity 0.06 unity of distance should be enough between the camera to create depth in the user look.    
 But apparently have a camera distance of:     
-- 0.06: Almost not depth    
-- 1: give the feeling of depth without having to focus     
-- 5: give the a great feeling of depth but the brain have to focus first    
+- 0.06: Create almost not depth    
+- 1: Give the feeling of depth without having the user to focus     
+- 5: Give the a great feeling of depth but the brain have to focus first    
 - 10: the brain do not understand, but when it succeed to focus... you have a nice feeling of depth on far distance.     
+        
 If you want to try, experiment that. Try this [APK](https://github.com/JamsCenter/2017_08_06_Wiki_StereoExperiment/raw/master/Application/Experiments/2017_08_07_00H_StereoDepthExperiment.apk)       
+
+### The observation n°2
+If the user start with a camera distance of 0.06<->3 , does not need to focus
+If the user start with a camera distance of 0.4+, he need to focus for the brain to translate the depth
+If the user start with a camera distance of 10+, the brain has some real difficulty to translate the depth
+But if you start at 0.06 and increase the distance smoothly, the user will almost not feel the difference !
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHme_NrfG0j5pGmNu5nXbuFnx8aAFKojugLdOixFE3IEci-ajPHA)
