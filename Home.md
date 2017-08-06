@@ -1,7 +1,8 @@
 ![](https://i.ytimg.com/vi/wZj_1gWn1Fg/maxresdefault.jpg)
 
 # Perfect Stereo Photo
-- 
+![](http://www.richkurz.com/life/balloon/StereoPair.jpg)      
+http://www.richkurz.com/life/balloon/StereoPair.jpg      
 
 # Questions to explore
 - Can we make stereo photo of google map ?
