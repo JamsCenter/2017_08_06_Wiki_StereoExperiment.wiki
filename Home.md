@@ -26,4 +26,8 @@ If the user start with a camera distance of 0.06<->3 , he does not need to focus
 If the user start with a camera distance of 0.4+, he need to focus for the brain to translate the depth      
 If the user start with a camera distance of 10+, the brain has some real difficulty to translate the depth     
 But if you start at 0.06 and increase the distance smoothly, the user will almost not feel the difference !    
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHme_NrfG0j5pGmNu5nXbuFnx8aAFKojugLdOixFE3IEci-ajPHA)     
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHme_NrfG0j5pGmNu5nXbuFnx8aAFKojugLdOixFE3IEci-ajPHA)  
+
+
+## Nice Links
+- What is stereo depth: https://www.codeproject.com/Articles/257340/Creating-D-Image-from-DepthMap   
