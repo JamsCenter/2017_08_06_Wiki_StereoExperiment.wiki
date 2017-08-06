@@ -1,4 +1,4 @@
-
+![](https://i.ytimg.com/vi/wZj_1gWn1Fg/maxresdefault.jpg)
 
 # Perfect Stereo Photo
 - 
