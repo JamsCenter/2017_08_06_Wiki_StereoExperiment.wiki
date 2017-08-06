@@ -22,7 +22,7 @@ But apparently have a camera distance of:
 If you want to try, experiment that. Try this [APK](https://github.com/JamsCenter/2017_08_06_Wiki_StereoExperiment/raw/master/Application/Experiments/2017_08_07_00H_StereoDepthExperiment.apk)       
 
 ### The observation n°2
-If the user start with a camera distance of 0.06<->3 , does not need to focus      
+If the user start with a camera distance of 0.06<->3 , he does not need to focus      
 If the user start with a camera distance of 0.4+, he need to focus for the brain to translate the depth      
 If the user start with a camera distance of 10+, the brain has some real difficulty to translate the depth     
 But if you start at 0.06 and increase the distance smoothly, the user will almost not feel the difference !    
