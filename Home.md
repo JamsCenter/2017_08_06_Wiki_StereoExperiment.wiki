@@ -9,12 +9,14 @@ Maybe if we use lots of photo in stereo view of our environment and switch for o
 That the objective of this experiment.       
 Explore the possibilities and the limits of this idea.     
 
-# Perfect Stereo Photo
+# Draft memo
+## Perfect Stereo Photo
 ![](http://www.richkurz.com/life/balloon/StereoPair.jpg)      
 http://www.richkurz.com/life/balloon/StereoPair.jpg      
 
-# Questions to explore
-- Can we make stereo photo of google map ?
+## Questions to explore
+- Can we make stereo photo of google map environment ?
+
 
 
 # Draft Observation
