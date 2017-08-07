@@ -16,7 +16,7 @@ http://www.richkurz.com/life/balloon/StereoPair.jpg
 
 ## Questions to explore
 - Can we make stereo photo of google map environment ?
-
+- Is the technique is already existing ? ;)
 
 
 # Draft Observation
