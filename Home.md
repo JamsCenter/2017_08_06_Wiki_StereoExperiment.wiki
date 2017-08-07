@@ -32,6 +32,17 @@ But if you start at 0.06 and increase the distance smoothly, the user will almos
 
 ![](https://github.com/JamsCenter/2017_08_06_Wiki_StereoExperiment/blob/master/WebRef/ExperimentDepth02.gif?raw=true)  
 
+
+## Create Depth without Stereo
+### Question
+How can we create detph without stereo rendering ?
+
+### Observation n°1: Shadow
+Having shadow allow the brain to understand the depth in the image
+### Observation n°2: Rotation 
+Having a camera movement give all the brain need to understand a 3D environement
+### Observation n°2: Overlapping
+Having object one in front a other one give indicator to the brain of which is the nearest.
 ## Nice Links
 - What is stereo depth: https://www.codeproject.com/Articles/257340/Creating-D-Image-from-DepthMap       
 ![](https://www.codeproject.com/KB/graphics/3dgenerator/DoubleTes.jpg)
